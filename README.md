@@ -1,13 +1,16 @@
-<img src="assets/profile-banner.svg" width="100%" alt="Miguel Esparza Armenta (Mike) — Computational Biomedicine. DNA meets code.">
+<picture>
+  <source media="(max-width: 650px)" srcset="assets/profile-narrow.svg">
+  <img src="assets/profile-banner.svg" width="100%" alt="Miguel Esparza Armenta (Mike) — Computational Biomedicine. DNA meets code.">
+</picture>
 
-I'm a **biomedical scientist** and lecturer at Universidad Autónoma de Occidente (UAdeO), pursuing an MSc in Bioinformatics at Universidad Internacional de La Rioja (UNIR). I build open-source tools for molecular biology and teach students to analyze biomedical data reproducibly.
+I'm a **biomedical scientist** and lecturer at Universidad Autónoma de Occidente (UAdeO), pursuing an MSc in Bioinformatics at Universidad Internacional de La Rioja (UNIR). I develop open-source tools for molecular biology and teach reproducible data analysis.
 
 ## Selected projects
 
 <p align="center">
-  <a href="https://github.com/Mike-EA/rflpSNP"><img width="32%" src="assets/rflpsnp.svg" alt="rflpSNP — R package for in silico SNP genotyping design"></a>
-  <a href="https://mike-ea.github.io/restriction-enzymes-biomedicine/"><img width="32%" src="assets/book.svg" alt="Read Restriction Enzymes — Fundamentals and Experimental Designs"></a>
-  <a href="https://github.com/Mike-EA/biostatistics-workflows"><img width="32%" src="assets/workflows.svg" alt="Biostatistics Workflows — R tutorials for biomedical data analysis and RNA-seq"></a>
+  <a href="https://github.com/Mike-EA/rflpSNP"><picture><source media="(max-width: 800px)" srcset="assets/rflpsnp-narrow.svg"><img width="260" src="assets/rflpsnp.svg" alt="rflpSNP — R package for in silico SNP genotyping design"></picture></a>
+  <a href="https://mike-ea.github.io/restriction-enzymes-biomedicine/"><picture><source media="(max-width: 800px)" srcset="assets/book-narrow.svg"><img width="260" src="assets/book.svg" alt="Read Restriction Enzymes — Fundamentals and Experimental Designs"></picture></a>
+  <a href="https://github.com/Mike-EA/biostatistics-workflows"><picture><source media="(max-width: 800px)" srcset="assets/workflows-narrow.svg"><img width="260" src="assets/workflows.svg" alt="Biostatistics Workflows — R tutorials for biomedical data analysis and RNA-seq"></picture></a>
 </p>
 
 **[rflpSNP](https://github.com/Mike-EA/rflpSNP)** simulates PCR-RFLP and tetra-primer ARMS-PCR assays for known SNPs. Candidate designs require experimental validation.
