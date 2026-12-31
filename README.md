@@ -1,61 +1,37 @@
-<!-- Academic and scientific portfolio · Mike-EA -->
-<div align="center">
-  <img src="assets/profile-banner.svg" alt="MIKE — Computational Biomedicine" width="100%">
-</div>
+<img src="assets/profile-banner.svg" width="100%" alt="Miguel Esparza Armenta (Mike) — Computational Biomedicine. DNA meets code.">
 
-<h1 align="center">Miguel Esparza Armenta</h1>
-
-<p align="center">
-  <strong>Biomedical Scientist · Bioinformatics · Scientific Computing</strong>
-</p>
-
-I am a biomedical scientist, university lecturer, and MSc student in Bioinformatics. My work brings together molecular biology, computational methods, and reproducible research to address biomedical questions, with an emphasis on connecting computational predictions to experimental evidence.
-
-## Research interests
-
-| Research area | Focus |
-| :--- | :--- |
-| **Molecular and computational biology** | Genomics, molecular genotyping, and bioinformatics |
-| **Molecular epidemiology** | Antimicrobial resistance and genomic surveillance |
-| **Immunology and metabolism** | Immune regulation, immunometabolism, and metabolic diseases |
-| **Biomedical data science** | Biostatistics, transcriptomics, and reproducible research |
+I'm a **biomedical scientist** and lecturer at Universidad Autónoma de Occidente (UAdeO), pursuing an MSc in Bioinformatics at Universidad Internacional de La Rioja (UNIR). I build open-source tools for molecular biology and teach students to analyze biomedical data reproducibly.
 
 ## Selected projects
 
-### [rflpSNP](https://github.com/Mike-EA/rflpSNP)
+<p align="center">
+  <a href="https://github.com/Mike-EA/rflpSNP"><img width="32%" src="assets/rflpsnp.svg" alt="rflpSNP — R package for in silico SNP genotyping design"></a>
+  <a href="https://mike-ea.github.io/restriction-enzymes-biomedicine/"><img width="32%" src="assets/book.svg" alt="Read Restriction Enzymes — Fundamentals and Experimental Designs"></a>
+  <a href="https://github.com/Mike-EA/biostatistics-workflows"><img width="32%" src="assets/workflows.svg" alt="Biostatistics Workflows — R tutorials for biomedical data analysis and RNA-seq"></a>
+</p>
 
-**Scientific software · R package**
+**[rflpSNP](https://github.com/Mike-EA/rflpSNP)** simulates PCR-RFLP and tetra-primer ARMS-PCR assays for known SNPs. Candidate designs require experimental validation.
 
-An R package for the *in silico* design and simulation of PCR-RFLP and tetra-primer ARMS-PCR assays for SNP genotyping. It supports traceable workflows for primer design, product simulation, and predicted electrophoretic patterns. Candidate designs require independent specificity assessment and experimental validation.
+[![R-CMD-check](https://github.com/Mike-EA/rflpSNP/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/Mike-EA/rflpSNP/actions/workflows/R-CMD-check.yaml)
+[![Latest release](https://img.shields.io/github/v/release/Mike-EA/rflpSNP?label=release&color=19799B&labelColor=142C49)](https://github.com/Mike-EA/rflpSNP/releases/latest)
+[![Documentation](https://img.shields.io/badge/docs-pkgdown-3264B5?labelColor=142C49)](https://mike-ea.github.io/rflpSNP/)
+[![DOI 10.5281/zenodo.21425389](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21425389-146D70?labelColor=142C49)](https://doi.org/10.5281/zenodo.21425389)
 
-[Documentation](https://mike-ea.github.io/rflpSNP/) · [Repository](https://github.com/Mike-EA/rflpSNP) · [DOI](https://doi.org/10.5281/zenodo.21425389)
+## Research interests
 
-### [Restriction Enzymes — Fundamentals and Experimental Designs](https://github.com/Mike-EA/restriction-enzymes-biomedicine)
-
-**Open educational book · Molecular biology**
-
-An open educational book in development that connects molecular principles, biomedical applications, computational design, and experimental validation.
-
-[Read the book](https://mike-ea.github.io/restriction-enzymes-biomedicine/) · [Repository](https://github.com/Mike-EA/restriction-enzymes-biomedicine)
-
-### [Biostatistics Workflows](https://github.com/Mike-EA/biostatistics-workflows)
-
-**Open educational resources · Reproducible research**
-
-A collection of reproducible workflows in R for biomedical data analysis, scientific visualization, and differential gene expression, with documented examples and teaching materials.
-
-[Explore the workflows](https://github.com/Mike-EA/biostatistics-workflows)
+<img src="assets/dna.svg" height="21" align="absmiddle" alt=""> **Molecular and computational biology** · Genomics and SNP genotyping  
+<img src="assets/network.svg" height="21" align="absmiddle" alt=""> **Molecular epidemiology** · Genomic surveillance of antimicrobial resistance  
+<img src="assets/immune.svg" height="21" align="absmiddle" alt=""> **Immunology and metabolism** · Immunometabolism and metabolic disease  
+<img src="assets/data.svg" height="21" align="absmiddle" alt=""> **Biomedical data science** · Biostatistics and transcriptomics
 
 ## Scientific computing
 
-| Programming and analysis | Reproducible research and documentation |
-| :--- | :--- |
-| `R` · `Python` · `Bioconductor` | `Linux` · `Git` · `Quarto` · `LaTeX` |
-
-## Academic affiliations
-
-**Universidad Autónoma de Occidente (UAdeO)**  
-University lecturer · Biomedical sciences
-
-**Universidad Internacional de La Rioja (UNIR)**  
-MSc in Bioinformatics · In progress
+<p>
+  <img alt="R" src="https://img.shields.io/badge/R-142C49?style=for-the-badge&amp;logo=r&amp;logoColor=75BDFF">
+  <img alt="Python" src="https://img.shields.io/badge/Python-142C49?style=for-the-badge&amp;logo=python&amp;logoColor=FFDC73">
+  <img alt="Bioconductor" src="https://img.shields.io/badge/Bioconductor-176575?style=for-the-badge">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-142C49?style=for-the-badge&amp;logo=linux&amp;logoColor=F6CF64">
+  <img alt="Git" src="https://img.shields.io/badge/Git-142C49?style=for-the-badge&amp;logo=git&amp;logoColor=FF9376">
+  <img alt="Quarto" src="https://img.shields.io/badge/Quarto-142C49?style=for-the-badge&amp;logo=quarto&amp;logoColor=86D6FF">
+  <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-142C49?style=for-the-badge&amp;logo=latex&amp;logoColor=61E0C7">
+</p>
